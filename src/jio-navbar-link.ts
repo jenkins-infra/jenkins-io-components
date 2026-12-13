@@ -14,10 +14,18 @@ export class NavbarLink extends LitElement {
   border-radius: 0.375rem;
   transition: color 0.15s ease-in-out, background-color 0.15s ease-in-out, border-color 0.15s ease-in-out;
 }
+.btn {
+  border-radius: 0;
+}
 .nav-link:hover {
   text-decoration: none;
   color: rgba(255, 255, 255, 0.8);
   background-color: rgba(255, 255, 255, 0.08);
+}
+.btn:hover {
+  text-decoration: underline;
+  color: rgba(255, 255, 255, 0.55);
+  background-color: transparent;
 }
 .dropdown-item {
   background-color: transparent;
