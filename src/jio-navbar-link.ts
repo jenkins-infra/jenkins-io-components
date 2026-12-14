@@ -11,15 +11,26 @@ export class NavbarLink extends LitElement {
   padding-left: 0.5rem;
   padding-right: 0.5rem;
   text-decoration: none;
+  border-radius: 0.375rem;
   transition: color 0.15s ease-in-out, background-color 0.15s ease-in-out, border-color 0.15s ease-in-out;
 }
+.btn {
+  border-radius: 0;
+}
 .nav-link:hover {
+  text-decoration: none;
+  color: rgba(255, 255, 255, 0.8);
+  background-color: rgba(255, 255, 255, 0.08);
+}
+.btn:hover {
   text-decoration: underline;
   color: rgba(255, 255, 255, 0.55);
+  background-color: transparent;
 }
 .dropdown-item {
   background-color: transparent;
   border: 0;
+  border-radius: 0;
   clear: both;
   color: #212529;
   display: block;
@@ -37,7 +48,7 @@ export class NavbarLink extends LitElement {
   text-decoration: none;
 }
 
-.active {
+.nav-link.active {
 	color: #fff;
 	text-decoration: none;
 	background-color: #0070EB;
